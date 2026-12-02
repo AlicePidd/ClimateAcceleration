@@ -147,6 +147,7 @@
       # 3 = vel ≥ quantile(., 0.25) i.e., everything else
       # vel_breaks <- quantile(vel_vals, 0.25) # 24.75361 (25th percentile of ALL values)
       # vel_breaks <- quantile(vel_vals[vel_vals >= 0], 0.25) # 27.7718 (25th percentile of non-negative values only)
+    
       vel_breaks <- quantile(vel_vals[vel_vals >= 0], 0.30) # 32.16665 (30th percentile of non-negative values only)
       vel_breaks 
       vel_hbreaks <- quantile(vel_hvals[vel_hvals >= 0], 0.30) # 35.79337 (30th percentile of non-negative historical values only)
@@ -157,7 +158,7 @@
     ### For accel: Middle-ish 30% method (for accel only) -------------
       # (abs val gives the abs max, then just make it negative for symmetrical breaks)
       accel_breaks <- quantile(abs(accel_hvals), 0.15) 
-      accel_breaks # 0.3965666
+      accel_breaks # 3.965666
       
 
   
